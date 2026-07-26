@@ -162,6 +162,8 @@ TypeScript · Playwright · React + Vite · Express · axe-core · ESLint + Pret
 
 Built by **Tyler Johnson**. I build and stabilize end-to-end test suites — including Playwright automation rolled out across 30 repositories for a team at a major US financial institution. If your suite is slow, flaky, or nonexistent, that's the thing I fix.
 
+📄 **[Read the full case study →](CASE-STUDY.md)**
+
 ## License
 
 [MIT](LICENSE)
