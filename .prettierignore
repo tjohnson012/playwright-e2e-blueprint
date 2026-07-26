@@ -1,0 +1,9 @@
+node_modules
+dist
+**/dist/**
+playwright-report
+test-results
+blob-report
+**/flaky-report/**
+package-lock.json
+**/*-snapshots/**

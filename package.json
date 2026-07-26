@@ -1,0 +1,54 @@
+{
+  "name": "playwright-e2e-blueprint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A senior-SDET reference implementation for Playwright end-to-end testing: Page Object Model, custom fixtures, storageState auth, API + network mocking, accessibility, visual regression, and a flaky-test reliability case study.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite --config app/vite.config.ts",
+    "build": "vite build --config app/vite.config.ts",
+    "serve": "tsx app/server/index.ts",
+    "start": "npm run build && npm run serve",
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:chromium": "playwright test --project=chromium",
+    "test:ci": "playwright test --project=chromium --grep-invert @visual",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:update-snapshots": "playwright test tests/visual --update-snapshots",
+    "flaky": "playwright test --config=flaky-showcase/playwright.flaky.config.ts",
+    "report": "playwright show-report",
+    "lint": "eslint . && prettier --check .",
+    "lint:fix": "eslint . --fix && prettier --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.12.1",
+    "@playwright/test": "^1.62.0",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@typescript-eslint/eslint-plugin": "^8.15.0",
+    "@typescript-eslint/parser": "^8.15.0",
+    "@vitejs/plugin-react": "^4.3.3",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-playwright": "^2.0.1",
+    "prettier": "^3.3.3",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
